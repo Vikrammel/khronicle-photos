@@ -1,10 +1,10 @@
 # khronicle-photos
 
-The photos of the screensaver in Khronicle, a home screen for Google TV: 49 for the day and 50 for the evening and night.
+The photos of the screensaver in Khronicle, a home screen for Google TV: 50 for the day and 50 for the evening and night.
 
 ## Thank you
 
-These photos exist because 95 photographers and publishers gave their work to everyone, with no conditions. Khronicle shows each name under the date while the photo is on screen. To all of you: thank you.
+These photos exist because 96 photographers and publishers gave their work to everyone, with no conditions. Khronicle shows each name under the date while the photo is on screen. To all of you: thank you.
 
 Thanks also to [Wikimedia Commons](https://commons.wikimedia.org/), where every one of these photos was found, and to the people who sort and describe them there.
 
@@ -44,6 +44,7 @@ If a name, a source or a license is wrong, or if you made one of these photos an
 | [Clouds Over The Desert (Unsplash AKuzZrpJJew)](https://commons.wikimedia.org/wiki/File:Clouds_Over_The_Desert_(Unsplash_AKuzZrpJJew).jpg) | Hailey Kean | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Foggy Hills (Unsplash)](https://commons.wikimedia.org/wiki/File:Foggy_Hills_(Unsplash).jpg) | Tobias Tullius | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Mountain lake dam (Unsplash)](https://commons.wikimedia.org/wiki/File:Mountain_lake_dam_(Unsplash).jpg) | Paul Gilmore | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
+| [Lakeside Sunset in Nepal (Unsplash)](https://commons.wikimedia.org/wiki/File:Lakeside_Sunset_in_Nepal_(Unsplash).jpg) | Igor Ovsyannykov | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Pastures By Buckland Road (Unsplash)](https://commons.wikimedia.org/wiki/File:Pastures_By_Buckland_Road_(Unsplash).jpg) | Tobias Keller | [CC0 1.0](https://creativecommons.org/publicdomain/zero/1.0/) |
 | [Sunrise (50544645036)](https://commons.wikimedia.org/wiki/File:Sunrise_(50544645036).jpg) | Grand Teton National Park | Public domain |
 | [Sunrise at Colter Bay (48876277518)](https://commons.wikimedia.org/wiki/File:Sunrise_at_Colter_Bay_(48876277518).jpg) | Grand Teton National Park | Public domain |
