@@ -1,6 +1,6 @@
 # khronicle-photos
 
-The photos of the screensaver in Khronicle, a home screen for Google TV: 50 for the day and 50 for the evening and night.
+The photos of the screensaver in Khronicle, a home screen for Google TV: 50 for the day and 50 for the evening and night. In `earth/`, the maps from which it draws the Earth.
 
 ## Thank you
 
@@ -24,6 +24,21 @@ Each photo was cropped to 16:9, resized to 1920 × 1080 and saved as WebP. Nothi
 ## How they were chosen
 
 Calm and not too light in the lower left corner, where the clock stands; no glaring sun; the night photos dim enough for a dark room; at most two by the same source.
+
+## Earth
+
+The maps in `earth/1/` are made from NASA's, which are free to use. Thank you to the people who made them:
+
+| Files | From | Credit |
+|---|---|---|
+| `land-01` to `land-12`, one set for each month | [Blue Marble: Next Generation](https://science.nasa.gov/earth/earth-observatory/blue-marble-next-generation/), 2004 | NASA Earth Observatory |
+| `lights` | [Earth at Night](https://science.nasa.gov/earth/earth-observatory/earth-at-night/maps/), 2016 | NASA Earth Observatory |
+| `clouds`, `sky.jpg` | Blue Marble's map of the clouds, 2001 | NASA Earth Observatory |
+| `moon.png` | [CGI Moon Kit](https://science.nasa.gov/svs/cgi-moon-kit/) | NASA's Scientific Visualization Studio |
+
+They were resized to 8192 × 4096 points for the whole world and cut into 8 × 4 tiles, each with one row and column of the next. The step in the cloud map at 180° was softened. `sky.jpg` is a part of the cloud map, with a pattern made by a computer under it; `moon.png` is the moon's near side as seen from the Earth.
+
+NASA does not endorse Khronicle and is not connected with it.
 
 ## A mistake, or your photo?
 
