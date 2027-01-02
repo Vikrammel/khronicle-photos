@@ -44,10 +44,6 @@ NASA does not endorse Khronicle and is not connected with it.
 
 If a name, a source or a license is wrong, or if you made one of these photos and would rather not have it here, please open an issue. It will be corrected or removed.
 
-## Older photos
-
-`day/` and `night/` hold the first choice, for versions of Khronicle that still show it. Their photographers, licenses and sources are in [the earlier list](https://github.com/Vikrammel/khronicle-photos/blob/f91b719/README.md#day).
-
 ## Photos
 
 | Photo | By | License |
